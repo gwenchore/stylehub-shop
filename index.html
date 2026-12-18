@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StyleHub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>StyleHub</h1>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#contact">Contact</a>
+      <button id="cart-btn" class="cart-btn" type="button">🛍 Cart (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <main id="shop">
+    <h2>New Arrivals</h2>
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Search clothes..." aria-label="Search clothes">
+      <div class="filters" id="filters"></div>
+    </div>
+    <p id="empty-msg" class="empty-msg" hidden>No clothes found 💔 Try another word.</p>
+    <section class="product-grid" id="product-grid"></section>
+  </main>
+
+  <section id="contact" class="contact">
+    <h2>Contact the owner</h2>
+    <p>Questions about size, color or delivery? Message us 💌</p>
+    <div class="contact-links" id="contact-links"></div>
+  </section>
+
+  <footer>© StyleHub</footer>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart-panel" id="cart-panel" aria-label="Shopping cart">
+    <div class="panel-head">
+      <h3>Your Cart</h3>
+      <button type="button" class="icon-btn" id="close-cart" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <p class="total-row">Total <strong id="cart-total">$0.00</strong></p>
+      <button type="button" id="checkout-btn">Checkout</button>
+      <button type="button" id="clear-btn" class="secondary">Clear cart</button>
+    </div>
+  </aside>
+
+  <!-- Checkout window -->
+  <div class="modal" id="checkout-modal" hidden>
+    <div class="modal-box">
+      <div class="panel-head">
+        <h3>Checkout</h3>
+        <button type="button" class="icon-btn" id="close-checkout" aria-label="Close checkout">✕</button>
+      </div>
+
+      <label for="cust-name">Your name</label>
+      <input id="cust-name" type="text" placeholder="e.g. Sokha" autocomplete="name">
+
+      <label for="cust-phone">Phone number</label>
+      <input id="cust-phone" type="tel" placeholder="e.g. 012 345 678" autocomplete="tel">
+
+      <label for="cust-address">Delivery address / note</label>
+      <textarea id="cust-address" rows="3" placeholder="Street, city, or any note for the owner"></textarea>
+
+      <p class="form-label">Your order message</p>
+      <pre id="order-preview" class="order-preview"></pre>
+
+      <p id="form-error" class="form-error" hidden></p>
+
+      <div class="send-buttons" id="send-buttons"></div>
+      <p class="hint">Send the order to the owner in chat. The owner will confirm the price, delivery and payment with you.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
