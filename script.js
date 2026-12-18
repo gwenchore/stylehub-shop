@@ -18,26 +18,26 @@ const OWNER = {
 const SIZES = ["S", "M", "L", "XL"];
 
 const products = [
-  { id: 1,  name: "Red Zip Jacket + Olive Baggy Pants",   price: 38, category: "Streetwear",   image: "images/y2k.jpg" },
-  { id: 2,  name: "Autumn Vest + Cardigan Set",           price: 42, category: "Cozy Layers",  image: "images/attum_set.jpg" },
-  { id: 3,  name: "Navy Cable Sweater + Deep Blue Jeans", price: 45, category: "Cozy Layers",  image: "images/baggyset.jpg" },
-  { id: 4,  name: "Green Striped Polo + Light Jeans",     price: 36, category: "Streetwear",   image: "images/cortis.jpg" },
-  { id: 5,  name: "Navy Cardigan + Tulle Top Set",        price: 40, category: "Girly",        image: "images/girlyset.jpg" },
-  { id: 6,  name: "Blue Striped Polo + Cream Bermudas",   price: 34, category: "Girly",        image: "images/jort.jpg" },
-  { id: 7,  name: "Plaid Shirt + Parachute Pants",        price: 35, category: "Streetwear",   image: "images/pant.jpg" },
-  { id: 8,  name: "Yellow Knit Polo + Cargo Pants",       price: 44, category: "Streetwear",   image: "images/shirt.jpg" },
-  { id: 9,  name: "Mint Tank + Charm Denim Shorts",       price: 32, category: "Girly",        image: "images/star.jpg" },
-  { id: 10, name: "Retro Track Jacket + Star Jeans",      price: 46, category: "Streetwear",   image: "images/streetwearset.jpg" },
-  { id: 11, name: "Orange Knit Sweater + Plaid Scarf",    price: 39, category: "Cozy Layers",  image: "images/summer.jpg" },
-  { id: 12, name: "Wool Coat + Striped Scarf Set",        price: 58, category: "Cozy Layers",  image: "images/winter.jpg" },
-  { id: 13, name: "Olive Work Jacket + Straight Jeans",   price: 48, category: "Cozy Layers",  image: "images/workset.jpg" },
-  { id: 14, name: "Black Puff-Sleeve Top + Polka Dot Skirt", price: 41, category: "Girly",     image: "images/black.jpg" },
-  { id: 15, name: "Cable Knit Zip Cardigan (Navy / Cream)",  price: 47, category: "Cozy Layers", image: "images/sweater.jpg" },
-  { id: 16, name: "Grey Knit Vest + Black Midi Skirt",       price: 43, category: "Cozy Layers", image: "images/loose.jpg" },
-  { id: 17, name: "Blue Shirt + Wide Grey Pants",            price: 45, category: "Streetwear",  image: "images/blue.jpg" },
-  { id: 18, name: "Mint V-Neck Sweater + Check Skirt",       price: 40, category: "Girly",       image: "images/green.jpg" },
-  { id: 19, name: "Yellow Graphic Tee + Navy Parachute Pants", price: 37, category: "Streetwear", image: "images/yellow.jpg" },
-  { id: 20, name: "Grey Stripe Zip Hoodie",                  price: 36, category: "Streetwear",  image: "images/hoodie.jpg" }
+  { id: 1,  name: "Red Zip Jacket + Olive Baggy Pants",   price: 38, category: "Streetwear",   image: "y2k.jpg" },
+  { id: 2,  name: "Autumn Vest + Cardigan Set",           price: 42, category: "Cozy Layers",  image: "attum_set.jpg" },
+  { id: 3,  name: "Navy Cable Sweater + Deep Blue Jeans", price: 45, category: "Cozy Layers",  image: "baggyset.jpg" },
+  { id: 4,  name: "Green Striped Polo + Light Jeans",     price: 36, category: "Streetwear",   image: "cortis.jpg" },
+  { id: 5,  name: "Navy Cardigan + Tulle Top Set",        price: 40, category: "Girly",        image: "girlyset.jpg" },
+  { id: 6,  name: "Blue Striped Polo + Cream Bermudas",   price: 34, category: "Girly",        image: "jort.jpg" },
+  { id: 7,  name: "Plaid Shirt + Parachute Pants",        price: 35, category: "Streetwear",   image: "pant.jpg" },
+  { id: 8,  name: "Yellow Knit Polo + Cargo Pants",       price: 44, category: "Streetwear",   image: "shirt.jpg" },
+  { id: 9,  name: "Mint Tank + Charm Denim Shorts",       price: 32, category: "Girly",        image: "star.jpg" },
+  { id: 10, name: "Retro Track Jacket + Star Jeans",      price: 46, category: "Streetwear",   image: "streetwearset.jpg" },
+  { id: 11, name: "Orange Knit Sweater + Plaid Scarf",    price: 39, category: "Cozy Layers",  image: "summer.jpg" },
+  { id: 12, name: "Wool Coat + Striped Scarf Set",        price: 58, category: "Cozy Layers",  image: "winter.jpg" },
+  { id: 13, name: "Olive Work Jacket + Straight Jeans",   price: 48, category: "Cozy Layers",  image: "workset.jpg" },
+  { id: 14, name: "Black Puff-Sleeve Top + Polka Dot Skirt", price: 41, category: "Girly",     image: "black.jpg" },
+  { id: 15, name: "Cable Knit Zip Cardigan (Navy / Cream)",  price: 47, category: "Cozy Layers", image: "sweater.jpg" },
+  { id: 16, name: "Grey Knit Vest + Black Midi Skirt",       price: 43, category: "Cozy Layers", image: "loose.jpg" },
+  { id: 17, name: "Blue Shirt + Wide Grey Pants",            price: 45, category: "Streetwear",  image: "blue.jpg" },
+  { id: 18, name: "Mint V-Neck Sweater + Check Skirt",       price: 40, category: "Girly",       image: "green.jpg" },
+  { id: 19, name: "Yellow Graphic Tee + Navy Parachute Pants", price: 37, category: "Streetwear", image: "yellow.jpg" },
+  { id: 20, name: "Grey Stripe Zip Hoodie",                  price: 36, category: "Streetwear",  image: "hoodie.jpg" }
 ];
 
 /* =====================================================
